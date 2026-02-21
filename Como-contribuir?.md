@@ -1,10 +1,6 @@
-# Contribuindo para Agenda Tech Brasil
-
 Agradecemos seu interesse em contribuir para o Agenda Tech Brasil! Este documento contém as diretrizes para contribuir para este repositório.
 
-## Como Contribuir?
-
-### Adicionando um Novo Evento
+## Adicionando um Novo Evento
 
 Para adicionar um novo evento ou agenda, siga os passos abaixo:
 
@@ -21,7 +17,7 @@ Para adicionar um novo evento ou agenda, siga os passos abaixo:
 
 4. **Abertura de Pull Request**: Uma vez que a automação processa as alterações, um Pull Request será aberto automaticamente para a aprovação das mudanças. A equipe de mantenedores irá revisar o PR e, se tudo estiver conforme esperado, aprovará a adição.
 
-### Cancelando um Evento
+## Cancelando um Evento
 
 Para cancelar um(a) evento/agenda existente:
 
@@ -34,7 +30,7 @@ Para cancelar um(a) evento/agenda existente:
 
 4. **Pull Request para Remoção**: Um Pull Request será aberto automaticamente para que a remoção seja aprovada pelos mantenedores.
 
-## Diretrizes Gerais
+# Diretrizes Gerais
 
 - **Respeite os Templates**: Utilizar os templates de forma correta ajuda a manter a organização e eficiência do processo.
 - **Seja Claro e Objetivo**: Ao preencher as issues, seja claro em suas descrições para evitar confusões e atrasos no processo de revisão.
